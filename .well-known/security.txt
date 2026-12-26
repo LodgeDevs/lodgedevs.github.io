@@ -1,0 +1,4 @@
+Contact: https://github.com/LodgeDevs/lodgedevs.github.io
+Contact: https://discord.com/invite/QfsxrEJuNs
+Expires: 2027-12-26T00:00:00Z
+Preferred-Languages: en
